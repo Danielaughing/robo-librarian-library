@@ -1,0 +1,257 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robo-Librarian: The Archive of Unanswered Questions</title>
+  <link rel="stylesheet" href="style.css?v=project-roles">
+</head>
+<body>
+  <a class="skip-link" href="#stageTitle">Skip to current chapter</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-action="go-stage" data-stage="0">Robo-Librarian</a>
+    <nav class="nav-links" aria-label="Presentation navigation">
+      <button type="button" data-action="go-stage" data-stage="0">Opening</button>
+      <button type="button" data-action="go-stage" data-stage="1">Question</button>
+      <button type="button" data-action="go-stage" data-stage="6">Algorithm</button>
+      <button type="button" data-action="go-stage" data-stage="7">Books</button>
+      <a href="books.xml" target="_blank" rel="noopener noreferrer">XML Database</a>
+      <button type="button" data-action="open-team" aria-controls="teamModal" aria-expanded="false">Project Roles</button>
+      <button type="button" data-action="reset">Reset</button>
+    </nav>
+  </header>
+
+  <div class="team-modal hidden" id="teamModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="teamModalTitle">
+    <div class="team-modal-backdrop" data-action="close-team"></div>
+    <section class="team-modal-panel">
+      <header class="team-modal-header">
+        <div>
+          <p class="eyebrow">Project Credits</p>
+          <h2 id="teamModalTitle">Project Roles</h2>
+        </div>
+        <button class="team-modal-close" type="button" data-action="close-team" aria-label="Close project roles">×</button>
+      </header>
+
+      <div class="team-modal-content">
+        <article class="team-role">
+          <h3><span>01</span> Gu Xinle</h3>
+          <h4>Project Lead, Overall Planning, and Final Integration</h4>
+          <p>As the group leader, Gu Xinle was responsible for the overall project plan, task allocation, and progress coordination. During the early stage, Gu established the direction of “Robo-Librarian: The Archive of Unanswered Questions,” combining the idea of a future library with a book recommendation algorithm and digital humanities reflection. Gu also designed the website's overall narrative journey.</p>
+          <p>Throughout development, Gu coordinated the connection between content design and coding, reviewed whether each page supported the central theme, and integrated the pages, writing, and functions completed by the group. Additional responsibilities included organizing discussions, testing the complete presentation flow, preparing the final materials, and introducing the project's background, central concept, and digital humanities questions during the presentation.</p>
+        </article>
+
+        <article class="team-role">
+          <h3><span>02</span> Zhang Xiangyang</h3>
+          <h4>Human Question Archive and Content Design</h4>
+          <p>Zhang Xiangyang was mainly responsible for the content design and presentation of the “Archive of Human Questions.” These are not the multiple-choice prompts used by the Robo-Librarian to identify a visitor's discipline, reading goal, or emotional state. Instead, they are unanswered human questions that the project aims to preserve and display.</p>
+          <p>The main work included developing and organizing the following questions:</p>
+          <ul class="team-question-list">
+            <li>Can a machine remember something it never experienced?</li>
+            <li>Does automation free humans from work, or redefine what work means?</li>
+            <li>If consciousness can be simulated, does simulation become life?</li>
+            <li>Why do humans feel lonely in increasingly connected societies?</li>
+            <li>Who is responsible when an algorithm makes a moral decision?</li>
+            <li>Can technology preserve memory without changing it?</li>
+          </ul>
+          <p>During the presentation, Zhang explains how these questions were developed, how they connect with artificial intelligence, consciousness, automation, loneliness, ethics, and memory, and why technical calculation alone cannot produce a single answer. Zhang also explains the role of the Human Question Archive: visitors can explore not only their own question but also the questions and reading paths of others, demonstrating the project's openness and its digital humanities significance.</p>
+        </article>
+
+        <article class="team-role">
+          <h3><span>03</span> Yang Rui</h3>
+          <h4>Website Structure and Page Framework Development</h4>
+          <p>Yang Rui was mainly responsible for coding the website's basic structure and page framework, using HTML to construct the different functional areas.</p>
+          <p>The main work included building the opening page, question-generation area, Algorithmic Observatory, Living Bookshelf, Question Passport, and Archive of Human Questions. Sections, buttons, navigation elements, book cards, and information panels were used to organize the content.</p>
+          <p>Yang also ensured that the relationship between pages remained clear, allowing visitors to follow the sequence of entering the future library, selecting question variables, generating a question, observing the recommendation algorithm, receiving reading paths, and archiving the question. During the final stage, Yang worked with the other members to integrate and adjust the page structure.</p>
+        </article>
+
+        <article class="team-role">
+          <h3><span>04</span> Tao Yuming</h3>
+          <h4>Visual Design and CSS Development</h4>
+          <p>Tao Yuming was mainly responsible for the website's visual design and CSS, creating the atmosphere of a future library and digital archive in the year 2086.</p>
+          <p>The main work included designing the color palette, typography, backgrounds, buttons, borders, book cards, question archive, and recommendation pages, as well as implementing page layouts, animation, and interaction feedback. Tao also developed the responsive presentation so that the website could work properly on personal computers and school presentation equipment.</p>
+          <p>Tao incorporated SVG and PNG assets, book-cover graphics, and the future-library background into the website. This helped keep the technical functions consistent with the project's narrative and strengthened the visitor's sense of entering a Robo-Librarian archive.</p>
+        </article>
+
+        <article class="team-role">
+          <h3><span>05</span> Song Yiqian</h3>
+          <h4>Interaction Logic, Recommendation Algorithm, and Data Processing</h4>
+          <p>Song Yiqian was mainly responsible for the JavaScript interaction logic, recommendation algorithm, and data processing, serving as the primary developer of the website's core functions.</p>
+          <p>The main work included recording the visitor's selected core concepts, question lenses, disciplinary background, reading goals, and emotional signals, then generating a personalized question from those choices. Song also designed the weighted book-matching method, calculated Question Resonance, and produced the Primary Response, Alternative Pathways, Serendipity Recommendation, and Algorithmic Uncertainty results.</p>
+          <p>Song was also responsible for reading and parsing the XML book data, using LocalStorage to preserve the visitor's latest Question Passport, and implementing previous-question restoration, question-path switching, and the return-to-original-question function. During the final stage, Song checked JavaScript errors, tested the complete interaction flow, and improved offline operation.</p>
+        </article>
+
+        <article class="team-role team-role-shared">
+          <h3><span>06</span> Shared Group Work</h3>
+          <p>Alongside the individual responsibilities, all five members participated in project discussions, content revision, functional testing, and preparation for the final presentation. The development members jointly tested the page structure, visual styling, and interactions, while the content members reviewed whether the questions, explanations, and recommendation results accurately expressed the project's theme.</p>
+          <p>The group jointly completed website testing, presentation sequencing, and speaking practice. The final project demonstrates the use of HTML, CSS, JavaScript, and XML while communicating its central idea: an algorithm can calculate relationships between questions and books, but the true meaning that a question holds for a person must still be understood and created by humans.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <main class="experience-shell">
+    <aside class="profile-panel collapsed" aria-label="Current question profile">
+      <button class="profile-toggle" type="button" aria-expanded="false" aria-controls="profileContent" data-action="toggle-profile">
+        <span>Profile</span>
+        <small>Open</small>
+      </button>
+      <div class="profile-content" id="profileContent">
+      <div class="profile-topline">
+        <p class="eyebrow">Question Profile</p>
+        <span id="profileId">07-000</span>
+      </div>
+      <div class="progress-rail" id="progressRail" aria-label="Experience progress"></div>
+      <dl class="profile-list" id="profileList"></dl>
+      <div class="generated-question-card">
+        <p class="eyebrow">Generated Question</p>
+        <p id="persistentQuestion">No question reconstructed yet.</p>
+      </div>
+      <blockquote class="robot-voice" id="robotDialogue">Human visitor detected.</blockquote>
+      </div>
+    </aside>
+
+    <section class="stage active" id="home" data-stage="0" aria-labelledby="stageTitle">
+      <div class="hero-media" aria-hidden="true">
+        <div class="scanner-eye"></div>
+        <div class="scan-line"></div>
+      </div>
+      <div class="chapter-label">Chapter 0 · The Library Awakens</div>
+      <h1 id="stageTitle">The Archive of Unanswered Questions</h1>
+      <div class="terminal-card" aria-live="polite">
+        <p>ROBO-LIBRARIAN SYSTEM ONLINE</p>
+        <p>Human visitor detected.</p>
+        <p>Searching for a question profile...</p>
+        <p>No profile found. Initiating Question Reconstruction Protocol.</p>
+      </div>
+      <p class="hero-copy">Year 2086. Books are no longer organized only by authors, genres, or subjects. They are organized by the human questions they are capable of answering.</p>
+      <blockquote class="robot-dialogue">Welcome, human reader. You do not need to know which book you are looking for. First, tell me what kind of question is looking for you.</blockquote>
+      <div id="previousProfileNotice" class="previous-profile hidden"></div>
+      <div class="stage-actions">
+        <button class="button primary" type="button" data-action="next">Begin Question Reconstruction</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="1" aria-labelledby="conceptTitle">
+      <div class="chapter-label">Chapter 1 · The Question Chamber</div>
+      <h2 id="conceptTitle">What is your question about?</h2>
+      <p class="stage-copy">Choose one or more conceptual nodes. Each activated node connects to the central question the robot is reconstructing.</p>
+      <div class="concept-network">
+        <div class="central-node">Your Question</div>
+        <div class="option-grid orbit-grid" id="coreOptions"></div>
+      </div>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="prev">Back</button>
+        <button class="button primary" type="button" data-action="next">Continue to Lenses</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="2" aria-labelledby="lensTitle">
+      <div class="chapter-label">Chapter 1 · The Question Chamber</div>
+      <h2 id="lensTitle">Through which lens do you see it?</h2>
+      <p class="stage-copy">A concept becomes a human question only when it passes through a lens: ethics, identity, freedom, control, memory, or meaning.</p>
+      <div class="option-grid lens-grid" id="lensOptions"></div>
+      <article class="question-sentence" aria-live="polite">
+        <p class="eyebrow">Reconstructed Question</p>
+        <p id="generatedQuestion">Select a concept and a lens to generate your question.</p>
+      </article>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="prev">Back</button>
+        <button class="button primary" type="button" data-action="next">Reveal the Human Behind It</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="3" aria-labelledby="disciplineTitle">
+      <div class="chapter-label">Chapter 2 · The Human Behind the Question</div>
+      <h2 id="disciplineTitle">Where do you come from?</h2>
+      <p class="stage-copy">A question is never formed by concepts alone. Every question carries the history and discipline of the person who asks it.</p>
+      <div class="option-grid portal-grid" id="disciplineOptions"></div>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="prev">Back</button>
+        <button class="button primary" type="button" data-action="next">Choose Reading Mission</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="4" aria-labelledby="goalTitle">
+      <div class="chapter-label">Chapter 2 · The Human Behind the Question</div>
+      <h2 id="goalTitle">Choose your reading mission</h2>
+      <p class="stage-copy">Why are you reading? The same book can become a mechanism, a warning, a mirror, or a classroom example.</p>
+      <div class="option-grid mission-grid" id="goalOptions"></div>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="prev">Back</button>
+        <button class="button primary" type="button" data-action="next">Tune Mood Signal</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="5" aria-labelledby="moodTitle">
+      <div class="chapter-label">Chapter 2 · The Human Behind the Question</div>
+      <h2 id="moodTitle">What emotional signal accompanies your question?</h2>
+      <p class="stage-copy">The archive measures emotion only lightly, but even a 7% signal can change the shape of a reading path.</p>
+      <div class="signal-monitor">
+        <div class="waveform" aria-hidden="true"></div>
+        <div class="option-grid mood-grid" id="moodOptions"></div>
+      </div>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="prev">Back</button>
+        <button class="button primary" type="button" data-action="analyze">Enter Algorithmic Observatory</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="6" aria-labelledby="observatoryTitle">
+      <div class="chapter-label">Chapter 3 · The Algorithmic Observatory</div>
+      <h2 id="observatoryTitle">Observe the Recommendation Algorithm</h2>
+      <p class="stage-copy">The robot does not guess. It compares your profile with XML metadata and calculates several interpretive pathways.</p>
+      <div class="observatory-grid">
+        <article class="stabilized-profile">
+          <p class="eyebrow">Question Profile Stabilized</p>
+          <div id="stabilizedProfile"></div>
+        </article>
+        <article class="weight-panel">
+          <p class="eyebrow">Weighted Scoring Modules</p>
+          <div id="weightBars"></div>
+        </article>
+      </div>
+      <div class="system-messages" id="systemMessages" aria-live="polite"></div>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="prev">Back</button>
+        <button class="button primary" type="button" data-action="reveal-results">Reveal Living Bookshelf</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="7" aria-labelledby="bookshelfTitle">
+      <div class="chapter-label">Chapter 4 · The Living Bookshelf</div>
+      <h2 id="bookshelfTitle">Reading Paths Generated</h2>
+      <p class="stage-copy">The library does not return one answer. It arranges possible ways your question could be understood.</p>
+      <div id="uncertaintyNotice" class="uncertainty-notice hidden" aria-live="polite"></div>
+      <div class="results-layout" id="results"></div>
+      <div class="stage-actions">
+        <button class="button secondary hidden" id="returnPreviousQuestion" type="button" data-action="restore-previous-question">Return to Previous Question</button>
+        <button class="button secondary" type="button" data-action="go-stage" data-stage="6">Return to Algorithm</button>
+        <button class="button primary" type="button" data-action="passport">Generate Question Passport</button>
+      </div>
+    </section>
+
+    <section class="stage" data-stage="8" aria-labelledby="archiveTitle">
+      <div class="chapter-label">Chapter 5 · The Question Archive</div>
+      <h2 id="archiveTitle">Would you like to archive the question you brought into the library?</h2>
+      <div class="archive-grid">
+        <article class="passport-card" id="passportCard" aria-live="polite"></article>
+        <article class="archive-wall">
+          <p class="eyebrow">Archive of Human Questions</p>
+          <div id="archiveQuestions" class="archive-question-list"></div>
+        </article>
+      </div>
+      <blockquote class="final-reflection">I can calculate the similarity between a book and a question. But I cannot calculate why the question matters to you.</blockquote>
+      <p class="project-statement">This is the boundary between algorithmic recommendation and humanistic reading.</p>
+      <div class="stage-actions">
+        <button class="button secondary" type="button" data-action="go-stage" data-stage="7">Return to Recommendations</button>
+        <button class="button secondary" type="button" data-action="go-stage" data-stage="3">Explore Another Discipline</button>
+        <button class="button primary" type="button" data-action="reset">Restart the Journey</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js?v=project-roles"></script>
+</body>
+</html>

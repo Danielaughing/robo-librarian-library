@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="460" viewBox="0 0 320 460" role="img" aria-label="Life and biology book cover">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#102017"/><stop offset="1" stop-color="#1f6e56"/></linearGradient></defs>
+  <rect width="320" height="460" rx="18" fill="url(#g)"/>
+  <rect x="34" y="34" width="252" height="392" rx="14" fill="none" stroke="#8af0c7" stroke-width="3"/>
+  <path d="M110 92c95 70 95 190 0 276M210 92c-95 70-95 190 0 276" fill="none" stroke="#f5c978" stroke-width="8" stroke-linecap="round"/>
+  <path d="M116 140h88M102 194h116M102 248h116M116 302h88" stroke="#63d8ff" stroke-width="7" stroke-linecap="round"/>
+  <text x="160" y="404" fill="#eef7ff" font-size="28" font-family="Arial" text-anchor="middle">LIFE</text>
+</svg>

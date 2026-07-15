@@ -1,0 +1,12 @@
+ROBO-LIBRARIAN - OFFLINE PRESENTATION
+
+1. Copy the ZIP file to the school computer.
+2. Extract the entire ZIP file to a normal folder.
+3. Keep index.html, script.js, style.css, and the images folder together.
+4. Double-click index.html.
+5. Open it with a current version of Microsoft Edge or Google Chrome.
+6. Press F11 for full-screen presentation mode.
+
+No internet connection, VS Code, Python, Live Server, installation, or login is required.
+
+Important: Do not open index.html while it is still inside the ZIP preview. Extract the ZIP first.

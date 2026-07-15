@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<futureLibrary>
+  <book id="B001">
+    <title>Do Androids Dream of Electric Sheep?</title>
+    <author>Philip K. Dick</author>
+    <shelf>Human-Machine Coexistence</shelf>
+    <metadata>
+      <coreTags><tag>artificial-intelligence</tag><tag>robotics</tag><tag>human-machine</tag><tag>consciousness</tag></coreTags>
+      <questionLenses><lens>ethics</lens><lens>identity</lens><lens>meaning</lens></questionLenses>
+      <disciplines><discipline>literature</discipline><discipline>digital-humanities</discipline></disciplines>
+      <readingGoals><goal>humanistic-reflection</goal><goal>presentation-example</goal></readingGoals>
+      <moods><mood>uncertain</mood><mood>solitary</mood></moods>
+    </metadata>
+    <humanQuestion>Can a machine become human, or only imitate humanity?</humanQuestion>
+    <robotComment>This novel is ideal for discussing androids, empathy, human identity, and future ethics.</robotComment>
+    <image>images/book-ai.svg</image>
+    <link>https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep%3F</link>
+  </book>
+  <book id="B002">
+    <title>The Quest for Artificial Intelligence</title>
+    <author>Nils J. Nilsson</author>
+    <shelf>Artificial Intelligence and Futures</shelf>
+    <metadata>
+      <coreTags><tag>artificial-intelligence</tag><tag>automation</tag><tag>robotics</tag></coreTags>
+      <questionLenses><lens>control</lens><lens>meaning</lens></questionLenses>
+      <disciplines><discipline>mathematics</discipline><discipline>mechanical-engineering</discipline></disciplines>
+      <readingGoals><goal>technical-overview</goal><goal>science-foundation</goal><goal>practical-inspiration</goal></readingGoals>
+      <moods><mood>curious</mood><mood>hopeful</mood></moods>
+    </metadata>
+    <humanQuestion>How did artificial intelligence become a field of knowledge?</humanQuestion>
+    <robotComment>A useful historical map for readers who want to understand AI as both technology and cultural idea.</robotComment>
+    <image>images/book-ai.svg</image>
+    <link>https://en.wikipedia.org/wiki/Artificial_intelligence</link>
+  </book>
+  <book id="B003">
+    <title>Homo Deus</title>
+    <author>Yuval Noah Harari</author>
+    <shelf>Artificial Intelligence and Futures</shelf>
+    <metadata>
+      <coreTags><tag>artificial-intelligence</tag><tag>life</tag><tag>society</tag><tag>consciousness</tag></coreTags>
+      <questionLenses><lens>freedom</lens><lens>control</lens><lens>meaning</lens></questionLenses>
+      <disciplines><discipline>digital-humanities</discipline><discipline>social-science</discipline><discipline>biology</discipline></disciplines>
+      <readingGoals><goal>humanistic-reflection</goal><goal>social-critique</goal><goal>interdisciplinary-exploration</goal></readingGoals>
+      <moods><mood>curious</mood><mood>critical</mood></moods>
+    </metadata>
+    <humanQuestion>How might future technologies redefine human life?</humanQuestion>
+    <robotComment>This book connects future technology with historical narratives about humans, data, and power.</robotComment>
+    <image>images/book-future.svg</image>
+    <link>https://en.wikipedia.org/wiki/Homo_Deus:_A_Brief_History_of_Tomorrow</link>
+  </book>
+  <book id="B004">
+    <title>Cybernetics</title>
+    <author>Norbert Wiener</author>
+    <shelf>Artificial Intelligence and Futures</shelf>
+    <metadata>
+      <coreTags><tag>automation</tag><tag>robotics</tag><tag>society</tag></coreTags>
+      <questionLenses><lens>control</lens><lens>ethics</lens></questionLenses>
+      <disciplines><discipline>mechanical-engineering</discipline><discipline>mathematics</discipline></disciplines>
+      <readingGoals><goal>technical-overview</goal><goal>science-foundation</goal><goal>practical-inspiration</goal></readingGoals>
+      <moods><mood>curious</mood><mood>critical</mood></moods>
+    </metadata>
+    <humanQuestion>How can feedback systems explain machines, animals, and communication?</humanQuestion>
+    <robotComment>An important bridge between automation, control systems, and the logic of recommendation.</robotComment>
+    <image>images/book-future.svg</image>
+    <link>https://en.wikipedia.org/wiki/Cybernetics:_Or_Control_and_Communication_in_the_Animal_and_the_Machine</link>
+  </book>
+  <book id="B005">
+    <title>What Is Life?</title>
+    <author>Erwin Schrodinger</author>
+    <shelf>Life and Consciousness</shelf>
+    <metadata>
+      <coreTags><tag>life</tag><tag>biology</tag><tag>consciousness</tag></coreTags>
+      <questionLenses><lens>meaning</lens><lens>identity</lens></questionLenses>
+      <disciplines><discipline>biology</discipline><discipline>mathematics</discipline></disciplines>
+      <readingGoals><goal>science-foundation</goal><goal>humanistic-reflection</goal><goal>practical-inspiration</goal></readingGoals>
+      <moods><mood>curious</mood><mood>hopeful</mood></moods>
+    </metadata>
+    <humanQuestion>Can life be understood through physics and information?</humanQuestion>
+    <robotComment>This text turns scientific explanation into a deeper question about the meaning of life.</robotComment>
+    <image>images/book-bio.svg</image>
+    <link>https://en.wikipedia.org/wiki/What_Is_Life%3F</link>
+  </book>
+  <book id="B006">
+    <title>The Selfish Gene</title>
+    <author>Richard Dawkins</author>
+    <shelf>Life and Consciousness</shelf>
+    <metadata>
+      <coreTags><tag>life</tag><tag>biology</tag><tag>evolution</tag><tag>society</tag></coreTags>
+      <questionLenses><lens>identity</lens><lens>control</lens></questionLenses>
+      <disciplines><discipline>biology</discipline><discipline>social-science</discipline></disciplines>
+      <readingGoals><goal>science-foundation</goal><goal>presentation-example</goal></readingGoals>
+      <moods><mood>curious</mood><mood>critical</mood></moods>
+    </metadata>
+    <humanQuestion>How does evolution shape behavior and social life?</humanQuestion>
+    <robotComment>A strong option for connecting biological theory with broader explanations of human behavior.</robotComment>
+    <image>images/book-bio.svg</image>
+    <link>https://en.wikipedia.org/wiki/The_Selfish_Gene</link>
+  </book>
+  <book id="B007">
+    <title>Consciousness Explained</title>
+    <author>Daniel C. Dennett</author>
+    <shelf>Life and Consciousness</shelf>
+    <metadata>
+      <coreTags><tag>consciousness</tag><tag>life</tag><tag>artificial-intelligence</tag></coreTags>
+      <questionLenses><lens>identity</lens><lens>meaning</lens></questionLenses>
+      <disciplines><discipline>biology</discipline><discipline>digital-humanities</discipline></disciplines>
+      <readingGoals><goal>science-foundation</goal><goal>humanistic-reflection</goal><goal>interdisciplinary-exploration</goal></readingGoals>
+      <moods><mood>curious</mood><mood>uncertain</mood></moods>
+    </metadata>
+    <humanQuestion>Is consciousness mysterious experience or explainable information processing?</humanQuestion>
+    <robotComment>This book helps move the consciousness question between philosophy, cognitive science, and computation.</robotComment>
+    <image>images/book-consciousness.svg</image>
+    <link>https://en.wikipedia.org/wiki/Consciousness_Explained</link>
+  </book>
+  <book id="B008">
+    <title>Sapiens</title>
+    <author>Yuval Noah Harari</author>
+    <shelf>Human Questions</shelf>
+    <metadata>
+      <coreTags><tag>life</tag><tag>evolution</tag><tag>society</tag></coreTags>
+      <questionLenses><lens>memory</lens><lens>meaning</lens><lens>identity</lens></questionLenses>
+      <disciplines><discipline>social-science</discipline><discipline>biology</discipline><discipline>digital-humanities</discipline></disciplines>
+      <readingGoals><goal>humanistic-reflection</goal><goal>presentation-example</goal></readingGoals>
+      <moods><mood>curious</mood><mood>critical</mood></moods>
+    </metadata>
+    <humanQuestion>How did humans become a storytelling species?</humanQuestion>
+    <robotComment>A broad bridge from biological evolution to civilization, language, and shared imagination.</robotComment>
+    <image>images/book-human.svg</image>
+    <link>https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind</link>
+  </book>
+  <book id="B009">
+    <title>Beast and Man</title>
+    <author>Mary Midgley</author>
+    <shelf>Human-Machine Coexistence</shelf>
+    <metadata>
+      <coreTags><tag>human-machine</tag><tag>life</tag><tag>consciousness</tag></coreTags>
+      <questionLenses><lens>identity</lens><lens>ethics</lens><lens>meaning</lens></questionLenses>
+      <disciplines><discipline>biology</discipline><discipline>literature</discipline></disciplines>
+      <readingGoals><goal>humanistic-reflection</goal><goal>science-foundation</goal><goal>interdisciplinary-exploration</goal></readingGoals>
+      <moods><mood>curious</mood><mood>uncertain</mood></moods>
+    </metadata>
+    <humanQuestion>What remains distinctive about being human?</humanQuestion>
+    <robotComment>This book turns the technical question of machine similarity into a question about human nature.</robotComment>
+    <image>images/book-consciousness.svg</image>
+    <link>https://en.wikipedia.org/wiki/Human_nature</link>
+  </book>
+  <book id="B010">
+    <title>The Robot's Rebellion</title>
+    <author>Keith E. Stanovich</author>
+    <shelf>Human-Machine Coexistence</shelf>
+    <metadata>
+      <coreTags><tag>robotics</tag><tag>consciousness</tag><tag>human-machine</tag></coreTags>
+      <questionLenses><lens>freedom</lens><lens>control</lens><lens>identity</lens></questionLenses>
+      <disciplines><discipline>mathematics</discipline><discipline>biology</discipline></disciplines>
+      <readingGoals><goal>technical-overview</goal><goal>humanistic-reflection</goal><goal>practical-inspiration</goal></readingGoals>
+      <moods><mood>critical</mood><mood>hopeful</mood></moods>
+    </metadata>
+    <humanQuestion>Can humans resist genetic, cognitive, and algorithmic control?</humanQuestion>
+    <robotComment>It uses the robot metaphor to discuss rationality, freedom, and the architecture of the mind.</robotComment>
+    <image>images/book-ai.svg</image>
+    <link>https://en.wikipedia.org/wiki/The_Robot%27s_Rebellion</link>
+  </book>
+  <book id="B011">
+    <title>The Stranger</title>
+    <author>Albert Camus</author>
+    <shelf>Human Questions</shelf>
+    <metadata>
+      <coreTags><tag>loneliness</tag><tag>society</tag><tag>consciousness</tag></coreTags>
+      <questionLenses><lens>freedom</lens><lens>meaning</lens><lens>identity</lens></questionLenses>
+      <disciplines><discipline>literature</discipline><discipline>digital-humanities</discipline></disciplines>
+      <readingGoals><goal>humanistic-reflection</goal><goal>presentation-example</goal><goal>interdisciplinary-exploration</goal></readingGoals>
+      <moods><mood>solitary</mood><mood>uncertain</mood></moods>
+    </metadata>
+    <humanQuestion>How does a person face the self in an absurd world?</humanQuestion>
+    <robotComment>A concise literary route into loneliness, alienation, and existential meaning.</robotComment>
+    <image>images/book-human.svg</image>
+    <link>https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)</link>
+  </book>
+  <book id="B012">
+    <title>One Hundred Years of Solitude</title>
+    <author>Gabriel Garcia Marquez</author>
+    <shelf>Human Questions</shelf>
+    <metadata>
+      <coreTags><tag>loneliness</tag><tag>society</tag><tag>life</tag></coreTags>
+      <questionLenses><lens>memory</lens><lens>meaning</lens><lens>identity</lens></questionLenses>
+      <disciplines><discipline>literature</discipline><discipline>social-science</discipline></disciplines>
+      <readingGoals><goal>humanistic-reflection</goal><goal>presentation-example</goal></readingGoals>
+      <moods><mood>solitary</mood><mood>curious</mood></moods>
+    </metadata>
+    <humanQuestion>How can family memory become a historical metaphor?</humanQuestion>
+    <robotComment>Useful for reading memory, community, repetition, and loneliness as cultural data.</robotComment>
+    <image>images/book-human.svg</image>
+    <link>https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude</link>
+  </book>
+  <book id="B013">
+    <title>From the Soil</title>
+    <author>Fei Xiaotong</author>
+    <shelf>Human Questions</shelf>
+    <metadata>
+      <coreTags><tag>society</tag><tag>life</tag><tag>loneliness</tag></coreTags>
+      <questionLenses><lens>identity</lens><lens>memory</lens><lens>control</lens></questionLenses>
+      <disciplines><discipline>social-science</discipline><discipline>digital-humanities</discipline></disciplines>
+      <readingGoals><goal>social-critique</goal><goal>presentation-example</goal></readingGoals>
+      <moods><mood>critical</mood><mood>curious</mood></moods>
+    </metadata>
+    <humanQuestion>How do social relations shape everyday life?</humanQuestion>
+    <robotComment>This book grounds humanistic questions in real social structures and relational patterns.</robotComment>
+    <image>images/book-human.svg</image>
+    <link>https://en.wikipedia.org/wiki/Fei_Xiaotong</link>
+  </book>
+  <book id="B014">
+    <title>Nineteen Eighty-Four</title>
+    <author>George Orwell</author>
+    <shelf>Artificial Intelligence and Futures</shelf>
+    <metadata>
+      <coreTags><tag>society</tag><tag>automation</tag><tag>artificial-intelligence</tag></coreTags>
+      <questionLenses><lens>control</lens><lens>freedom</lens><lens>ethics</lens></questionLenses>
+      <disciplines><discipline>literature</discipline><discipline>social-science</discipline></disciplines>
+      <readingGoals><goal>social-critique</goal><goal>humanistic-reflection</goal></readingGoals>
+      <moods><mood>critical</mood><mood>uncertain</mood></moods>
+    </metadata>
+    <humanQuestion>How do technology, language, and power transform freedom?</humanQuestion>
+    <robotComment>A strong path for discussing surveillance, information systems, and political imagination.</robotComment>
+    <image>images/book-future.svg</image>
+    <link>https://en.wikipedia.org/wiki/Nineteen_Eighty-Four</link>
+  </book>
+</futureLibrary>
